@@ -1,3 +1,4 @@
+```powershell
 # Luodaan uusi ryhmä projektille
  
 # Kysytään luotavan ryhmän nimi
@@ -22,3 +23,4 @@ foreach($Jäsen in $JäsenLista)
     Write-Host "Lisättiin $($Jäsen.SamAccountName) ryhmään $RyhmänNimi"
 }
 Write-Host "Valmis"
+```
